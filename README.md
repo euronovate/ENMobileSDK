@@ -8,6 +8,7 @@
   Native Android and iOS SDK to view and sign PDF documents with graphometric (biometric) signatures.<br>
   <a href="https://github.com/euronovate/ENMobileSDK/releases/latest"><b>Download the latest release</b></a> ·
   <a href="https://github.com/euronovate/ENMobileSDK/wiki">Documentation</a> ·
+  <a href="docs/README.md">Reference guides</a> ·
   <a href="https://github.com/euronovate/ENMobileSDK/wiki/Video-Tutorials">Video tutorials</a> ·
   <a href="CHANGELOG.md">Changelog</a>
 </p>
@@ -55,11 +56,13 @@ accounts.
 3. Follow the quick start for your platform:
    - [Android quick start](https://github.com/euronovate/ENMobileSDK/wiki/Android-Quick-Start)
    - [iOS quick start](https://github.com/euronovate/ENMobileSDK/wiki/iOS-Quick-Start)
+
+   For every module and option see the [reference guides](docs/README.md) (also in the zip).
 4. Or open the sample app in the zip (`android/sample`, `ios/sample`), paste your license and run it.
 
 ### Build your first app with AI
 
-Using an AI coding assistant? Paste [AI_PROMPT.md](AI_PROMPT.md) into it, together with the path of the unzipped
+Using an AI coding assistant? Paste the `AI_PROMPT.md` of the zip into it, together with the path of the unzipped
 package, and it will create a basic Android or iOS app that signs a PDF.
 
 
